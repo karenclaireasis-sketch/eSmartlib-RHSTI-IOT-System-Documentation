@@ -6,7 +6,7 @@
 | Setting | School library (Education priority area) |
 | Deployment partner | RHSTI |
 | Contact person | Teacher Ivy Bocoron |
-| Location | Room 213, Reading Area |
+| Location | Library |
 | Planned period | December 7 to 18, 2026 |
 | Members on site | Karen Claire Asis and Ahron Melvin Rada |
 
